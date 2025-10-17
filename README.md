@@ -36,10 +36,9 @@ What you’ll use
 - Use Copilot for suggestions, but read and edit the code.
 
 6) Commit with Git (do this every small step)
-- VS Code (easy): Source Control tab → stage → message → commit → “Sync Changes”.
-- Or Terminal (commands):
+- Terminal (commands):
   ```bash
-  git add -A
+  git add .
   git commit -m "feat: ball bounces off walls"
   git push origin main
   ```
